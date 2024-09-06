@@ -1,14 +1,10 @@
-import environment from '@/config/environment';
-import axios from 'axios';
-import { Session } from 'next-auth';
-import { getSession } from 'next-auth/react';
-
-interface CustomSession extends Session {
-  accessToken?: string;
-}
+import environment from "@/config/environment";
+import { SessionExtended } from "@/types/Auth";
+import axios from "axios";
+import { getSession } from "next-auth/react";
 
 const headers = {
-  'Content-Type': 'application/json',
+  "Content-Type": "application/json",
 };
 
 const instance = axios.create({
@@ -19,7 +15,7 @@ const instance = axios.create({
 
 instance.interceptors.request.use(
   async (request) => {
-    const session: CustomSession | null = await getSession();
+    const session: SessionExtended | null = await getSession();
     if (session && session.accessToken) {
       request.headers.Authorization = `Bearer ${session.accessToken}`;
     }
