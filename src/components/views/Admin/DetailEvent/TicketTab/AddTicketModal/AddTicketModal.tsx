@@ -11,7 +11,6 @@ import {
 } from "@nextui-org/react";
 import useAddTicketModal from "./useAddTicketModal";
 import { Controller } from "react-hook-form";
-import InputFile from "@/components/ui/InputFile";
 import { useEffect } from "react";
 
 interface PropTypes {
