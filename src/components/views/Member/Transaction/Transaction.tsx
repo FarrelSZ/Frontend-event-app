@@ -1,6 +1,5 @@
 import DataTable from "@/components/ui/DataTable";
-import { Chip, useDisclosure } from "@nextui-org/react";
-import Image from "next/image";
+import { Chip } from "@nextui-org/react";
 import { useRouter } from "next/router";
 import { Key, ReactNode, useCallback, useEffect } from "react";
 import { COLUMN_LISTS_TRANSACTION } from "./Transaction.constants";
