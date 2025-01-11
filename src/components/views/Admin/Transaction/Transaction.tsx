@@ -52,7 +52,7 @@ const Banner = () => {
           return (
             <DropdownAction
               onPressButtonDetail={() =>
-                push(`/member/transaction/${transaction?.orderId}`)
+                push(`/admin/transaction/${transaction?.orderId}`)
               }
               onPressButtonDelete={() => {
                 setSelectedId(`${transaction.orderId}`);
